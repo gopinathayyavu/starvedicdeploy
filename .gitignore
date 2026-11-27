@@ -1,0 +1,69 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django generated files
+staticfiles/
+media/
+*.log
+
+# Local databases and backups
+*.sqlite3
+*.db
+*.sql
+*.sql.gz
+backups/
+
+# Python testing and tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node dependencies and generated frontend files
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+
+# Frontend - deployed separately
+frontend/
+
+# LiveKit local configuration
+infra/livekit/livekit.yaml

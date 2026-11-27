@@ -1,0 +1,21 @@
+﻿[Unit]
+Description=Star Vedic Academy Django API
+After=network.target mysql.service
+Wants=mysql.service
+
+[Service]
+Type=simple
+User=starvedic
+Group=starvedic
+WorkingDirectory=/opt/starvedic/backend
+EnvironmentFile=/etc/starvedic/starvedic.env
+ExecStart=/opt/starvedic/venv/bin/gunicorn config.wsgi:application --bind 127.0.0.1:8000 --workers 2 --threads 2 --timeout 60 --access-logfile - --error-logfile -
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
